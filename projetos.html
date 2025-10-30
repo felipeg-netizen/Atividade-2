@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos - Vira-Amor</title>
+    <meta name="description" content="Conheça nossos projetos, saiba como ser voluntário ou como doar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <h1 class="logo"><a href="index.html">Vira-Amor</a></h1>
+            
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li class="dropdown">
+                        <a href="projetos.html" class="active">Como Ajudar</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#voluntariado">Seja Voluntário</a></li>
+                            <li><a href="#doacao">Faça uma Doação</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar modo escuro/claro">
+                <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="voluntariado" class="page-section">
+            <h2 class="section-title">Nossos Projetos e Voluntariado</h2>
+            <p class="section-subtitle">O seu tempo e talento podem salvar vidas. Conheça nossas frentes de atuação.</p>
+            
+            <div class="grid-container">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card">
+                        <picture>
+                            <source srcset="imagens/gatos-e-cachorros.webp" type="image/webp">
+                            <source srcset="imagens/gatos-e-cachorros.jpg" type="image/jpeg">
+                            <img src="imagens/gatos-e-cachorros.jpg" alt="Animal resgatado" class="card-image">
+                        </picture>
+                        <div class="card-body">
+                            <h3 class="card-title">Equipe de Resgate</h3>
+                            <span class="badge">Linha de Frente</span>
+                            <p>Atue diretamente no resgate de animais em situação de risco, oferecendo os primeiros socorros e transporte seguro para nosso abrigo.</p>
+                            <a href="cadastro.html" class="btn btn-primary">Quero participar</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card">
+                        <picture>
+                            <source srcset="imagens/cachorro-gato-abraco.webp" type="image/webp">
+                            <source srcset="imagens/cachorro-gato-abraco.jpg" type="image/jpeg">
+                            <img src="imagens/cachorro-gato-abraco.jpg" alt="Cão e gato no abrigo" class="card-image">
+                        </picture>
+                        <div class="card-body">
+                            <h3 class="card-title">Cuidados no Abrigo</h3>
+                             <span class="badge badge-secondary">Essencial</span>
+                            <p>Ajude na limpeza, alimentação, medicação e, o mais importante, na socialização e carinho dos animais que aguardam um lar.</p>
+                            <a href="cadastro.html" class="btn btn-primary">Quero participar</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card">
+                        <picture>
+                            <source srcset="imagens/gato-e-cachorro.webp" type="image/webp">
+                            <source srcset="imagens/gato-e-cachorro.jpg" type="image/jpeg">
+                            <img src="imagens/gato-e-cachorro.jpg" alt="Pessoa com animal" class="card-image">
+                        </picture>
+                        <div class="card-body">
+                            <h3 class="card-title">Feiras de Adoção</h3>
+                             <span class="badge badge-tertiary">Eventos</span>
+                            <p>Nossa ponte para um final feliz. Ajude na organização, transporte e apresentação dos animais em nossas feiras de adoção.</p>
+                            <a href="cadastro.html" class="btn btn-primary">Quero participar</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="doacao" class="page-section cta-section">
+             <div id="modal-doacao" class="modal">
+                 <div class="modal-content">
+                     <span class="modal-close">&times;</span>
+                     <h3>Obrigado por sua doação!</h3>
+                     <p>Sua contribuição via Pix foi recebida. Graças a você, podemos continuar nosso trabalho.</p>
+                     <div class="alert alert-success">Chave Pix: 123.456.789-00</div>
+                 </div>
+             </div>
+
+            <div class="grid-container align-items-center">
+                <div class="col-12 col-md-6">
+                    <h2 class="section-title">Faça uma Doação</h2>
+                    <p>Não pode ser voluntário? Sua contribuição financeira é vital. Ela custeia ração, vacinas, cirurgias e a manutenção do nosso espaço. Qualquer valor faz a diferença.</p>
+                    <button class="btn btn-primary btn-lg" id="btn-doar-pix">Doar com Pix</button>
+                    <button class="btn btn-secondary" disabled>Doar (Cartão - em breve)</button>
+                </div>
+                <div class="col-12 col-md-6">
+                    <picture>
+                        <source srcset="imagens/gato-e-cachorro.webp" type="image/webp">
+                        <source srcset="imagens/gato-e-cachorro.jpg" type="image/jpeg">
+                        <img src="imagens/gato-e-cachorro.jpg" alt="Cachorro e gato" class="img-fluid rounded">
+                    </picture>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <address>
+                <p>© 2025 Vira-Amor. Todos os direitos reservados.</p>
+                <p>Rua Pata Amiga, 123 - Bairro dos Pets - (11) 98765-4321</p>
+            </address>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
